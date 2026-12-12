@@ -1,6 +1,5 @@
 # MAD-GitHub-Assignment
 
-## Student Information
 
 ## Introduction
 Git is a version control system used to track changes in project files. GitHub is an online platform used to store and manage Git repositories.
